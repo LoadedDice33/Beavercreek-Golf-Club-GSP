@@ -1,0 +1,193 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: 3dg - Water Base Hazard Line default
+  m_Shader: {fileID: 4800000, guid: 5eb7c2f726df0504e97c3fab2964618b, type: 3}
+  m_ShaderKeywords: GRASS_FOLLOW_SURFACE_NORMAL GRASS_HEIGHT_SMOOTHING GRASS_HYBRID_NORMAL_LIGHTING
+    GRASS_IGNORE_GI_SPECULAR GRASS_PBR_LIGHTING GRASS_WIDTH_SMOOTHING THREE_GRASS_TYPES
+    VERTEX_DENSITY
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ColorMap:
+        m_Texture: {fileID: 2800000, guid: 98ae59a4b0e342846bf1b3fd27192ec0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Cube:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DensityTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Displacement:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassFloorColorTexture:
+        m_Texture: {fileID: 2800000, guid: df208c2ba1288c148b9ab813f1673cfb, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassTex00:
+        m_Texture: {fileID: 2800000, guid: 5d1e4317d63e67b4d810f28120560583, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassTex01:
+        m_Texture: {fileID: 2800000, guid: 5d1e4317d63e67b4d810f28120560583, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassTex02:
+        m_Texture: {fileID: 2800000, guid: 5d1e4317d63e67b4d810f28120560583, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassTex03:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _AtlasOffset00: 0.01
+    - _AtlasOffset01: 0.01
+    - _AtlasOffset02: 0.01
+    - _AtlasOffset03: 0.01
+    - _BumpScale: 1
+    - _BurnCutoff: 0.05
+    - _ColorMapTiling: 50
+    - _CullMode: 0
+    - _Cutoff: 0.5
+    - _DensityFalloffPower: 0.3
+    - _DensityFalloffScale: 1
+    - _DensityFalloffStart: 10
+    - _DetailNormalMapScale: 1
+    - _Disorder: 4.04
+    - _DstBlend: 0
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _GrassFadeEnd: 40
+    - _GrassFadeStart: 0
+    - _LODEnd: 50
+    - _LODMax: 2
+    - _LODStart: 0
+    - _MaxHeight00: 0.1
+    - _MaxHeight01: 0.08
+    - _MaxHeight02: 0.25
+    - _MaxHeight03: 1.5
+    - _Metallic: 0
+    - _MinHeight00: 0.1
+    - _MinHeight01: 0.08
+    - _MinHeight02: 0.2
+    - _MinHeight03: 0.2
+    - _Mode: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.02
+    - _Shininess: 0.078125
+    - _Smoothness00: 0.5
+    - _Smoothness01: 0.5
+    - _Smoothness02: 0.5
+    - _Smoothness03: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _Softness00: 0.547
+    - _Softness01: 0.5
+    - _Softness02: 0.5
+    - _Softness03: 0.5
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _Subsurface00: 0.3
+    - _Subsurface01: 0.3
+    - _Subsurface02: 0.3
+    - _Subsurface03: 0.3
+    - _TargetDensity: 0.045
+    - _TerrainSize: 50
+    - _TextureAtlasHeight00: 1
+    - _TextureAtlasHeight01: 1
+    - _TextureAtlasHeight02: 1
+    - _TextureAtlasHeight03: 1
+    - _TextureAtlasWidth00: 1
+    - _TextureAtlasWidth01: 1
+    - _TextureAtlasWidth02: 1
+    - _TextureAtlasWidth03: 1
+    - _TextureCutoff: 0.1
+    - _UVSec: 0
+    - _Weight00: 1.5
+    - _Weight01: 1.5
+    - _Weight02: 1.5
+    - _Weight03: 1.5
+    - _Width00: 0.007
+    - _Width01: 0.007
+    - _Width02: 0.009
+    - _Width03: 0.1
+    - _WindRotation: 0
+    - _ZWrite: 1
+    - _bladeSlopePower: 0.2
+    - _floorSlopePower: 0.2
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color00: {r: 0.47535378, g: 0.5, b: 0.45518863, a: 1}
+    - _Color01: {r: 1, g: 0.018271383, b: 0, a: 1}
+    - _Color02: {r: 0.3845223, g: 0.43329266, b: 0.35346, a: 0}
+    - _Color03: {r: 0.5, g: 0.7, b: 0.29999998, a: 1}
+    - _DensityValues: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _GrassFloorColor: {r: 0.38210514, g: 0.3962264, b: 0.36445352, a: 1}
+    - _ReflectColor: {r: 1, g: 1, b: 1, a: 0.5}
+    - _SecColor00: {r: 0.35746512, g: 0.3962264, b: 0.2971698, a: 1}
+    - _SecColor01: {r: 0.7058824, g: 0, b: 0.0769457, a: 1}
+    - _SecColor02: {r: 0.3574651, g: 0.39622638, b: 0.29716977, a: 1}
+    - _SecColor03: {r: 0.19999996, g: 0.5, b: 0.14999998, a: 1}
+    - _SpecColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    - _SpecColor00: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor01: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor02: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor03: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _WaveSpeed: {r: 0.05, g: 0, b: 0, a: 0.05}
+    - _WindParams: {r: 0.3, g: 1.2, b: 0.15, a: 1.3}
+    - _bladeSlopeShadeTint: {r: 0, g: 0, b: 0, a: 1}
+    - _floorSlopeShadeTint: {r: 0, g: 0, b: 0, a: 1}

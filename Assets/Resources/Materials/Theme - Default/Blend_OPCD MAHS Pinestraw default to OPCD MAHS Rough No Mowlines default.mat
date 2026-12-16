@@ -1,0 +1,292 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Blend_OPCD MAHS Pinestraw default to OPCD MAHS Rough No Mowlines default
+  m_Shader: {fileID: 4800000, guid: 0082a1fc89f2bf64e9ad7dc16250239a, type: 3}
+  m_ShaderKeywords: _BLACKBASEBLEND_ON _BLACKDISTANCEBLEND_ON _BLACKSURFACESMOOTHNATURAL_ON
+    _BLUEBASEBLEND_ON _BLUESURFACESMOOTHNATURAL_ON _GREENDISTANCEBLEND_ON _GREENSURFACESMOOTHNATURAL_ON
+    _REDBASEBLEND_ON _REDDISTANCEBLEND_ON _REDSURFACESMOOTHNATURAL_ON _SLOPESHADING_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseArray:
+        m_Texture: {fileID: 18700000, guid: 7beef1610adff8c4fb916ca0085cd48c, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlackHeightTexture:
+        m_Texture: {fileID: 2800000, guid: d05ab13478e3ec84c9eccc8cb3ce12e3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlueHeightTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailArray:
+        m_Texture: {fileID: 18700000, guid: f5bb3b9afaaf274418ac7a972b4410d1, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GreenHeightTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalArray:
+        m_Texture: {fileID: 18700000, guid: 1280b2f7a635077459fb823f3042a551, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RedHeightTexture:
+        m_Texture: {fileID: 2800000, guid: d05ab13478e3ec84c9eccc8cb3ce12e3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Satellite:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _BlackAOBrightness: 6
+    - _BlackBaseBlend: 1
+    - _BlackBaseIndex: 2
+    - _BlackBaseSatelliteSwitch: 0
+    - _BlackBaseTiling: 50
+    - _BlackBlendDistance: 0
+    - _BlackBlendSharpness: 1
+    - _BlackBlendStrength: 2
+    - _BlackChannelOpacity: 0
+    - _BlackDetailDesaturate: 0.5
+    - _BlackDetailDistance: 8
+    - _BlackDetailFalloff: 3
+    - _BlackDetailIndex: 6
+    - _BlackDetailOpacity: 0.3
+    - _BlackDetailTiling: 3.5
+    - _BlackDistanceBlend: 1
+    - _BlackDistanceFalloff: 0
+    - _BlackFalloff: 0.1
+    - _BlackFarNRMStrength: 1
+    - _BlackFarNRMTiling: 10
+    - _BlackMowlineAge: 0
+    - _BlackMowlineOffset: 0
+    - _BlackMowlineOpacity: 0.15
+    - _BlackMowlineRotation: 0
+    - _BlackMowlineTiling: 0
+    - _BlackMowlineVertCross: 0
+    - _BlackNRMBlendDistance: 10
+    - _BlackNRMFalloff: 3
+    - _BlackNearNRMStrength: 1
+    - _BlackNormalStrength: 0
+    - _BlackOverallColorStrength: 1.5
+    - _BlackParallaxX: 0
+    - _BlackSmoothX: 0
+    - _BlackSmoothness: 0
+    - _BlackSurfaceBrightness: 0.45
+    - _BlackSurfaceOpacity: 0.4
+    - _BlackSurfaceSmoothNatural: 1
+    - _BlackSurfaceTiling: 75
+    - _BlackUseSatelliteforBase: 0
+    - _BlueAOBrightness: 0
+    - _BlueBaseBlend: 1
+    - _BlueBaseIndex: 0
+    - _BlueBaseSatelliteSwitch: 0
+    - _BlueBaseTiling: 0
+    - _BlueBlendDistance: 20
+    - _BlueBlendSharpness: 1
+    - _BlueBlendStrength: 2
+    - _BlueChannelBlend: 0
+    - _BlueChannelOpacity: 0.6
+    - _BlueDetailDesaturate: 0
+    - _BlueDetailDistance: 20
+    - _BlueDetailFalloff: 0.1
+    - _BlueDetailIndex: 0
+    - _BlueDetailOpacity: 0.6
+    - _BlueDetailTiling: 1
+    - _BlueDistanceBlend: 0
+    - _BlueDistanceFalloff: 0.1
+    - _BlueFalloff: 0.1
+    - _BlueFarNRMStrength: 0
+    - _BlueFarNRMTiling: 1
+    - _BlueMowlineAge: 0
+    - _BlueMowlineOffset: 0
+    - _BlueMowlineOpacity: 0.2
+    - _BlueMowlineRotation: 0
+    - _BlueMowlineTiling: 0
+    - _BlueMowlineVertCross: 0
+    - _BlueNRMBlendDistance: 20
+    - _BlueNRMFalloff: 0.1
+    - _BlueNearNRMStrength: 0
+    - _BlueNormalStrength: 0
+    - _BlueOverallColorStrength: 1
+    - _BlueParallaxX: 0.12
+    - _BlueSmoothX: 0
+    - _BlueSmoothness: 0
+    - _BlueSurfaceBrightness: 0
+    - _BlueSurfaceOpacity: 0
+    - _BlueSurfaceSmoothNatural: 1
+    - _BlueSurfaceTiling: 1
+    - _BlueUseSatelliteforBase: 0
+    - _BumpScale: 1
+    - _CurvFix: 1
+    - _Cutoff: 0.5
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _GlobalBlendSharpness: 0.2
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _GreenAOBrightness: 0
+    - _GreenBaseBlend: 0
+    - _GreenBaseIndex: 0
+    - _GreenBaseSatelliteSwitch: 0
+    - _GreenBaseTiling: 0
+    - _GreenBlendDistance: 20
+    - _GreenBlendSharpness: 1
+    - _GreenBlendStrength: 2
+    - _GreenChannelBlend: 0
+    - _GreenChannelOpacity: 0.6
+    - _GreenDetailDesaturate: 0
+    - _GreenDetailDistance: 20
+    - _GreenDetailFalloff: 0.1
+    - _GreenDetailIndex: 0
+    - _GreenDetailOpacity: 0.6
+    - _GreenDetailTiling: 0
+    - _GreenDistanceBlend: 1
+    - _GreenDistanceFalloff: 0.1
+    - _GreenFalloff: 0.1
+    - _GreenFarNRMStrength: 0
+    - _GreenFarNRMTiling: 1
+    - _GreenMowlineAge: 0
+    - _GreenMowlineOffset: 0
+    - _GreenMowlineOpacity: 0.2
+    - _GreenMowlineRotation: 0
+    - _GreenMowlineTiling: 0
+    - _GreenMowlineVertCross: 0
+    - _GreenNRMBlendDistance: 20
+    - _GreenNRMFalloff: 0.1
+    - _GreenNearNRMStrength: 0
+    - _GreenNormalStrength: 0
+    - _GreenOverallColorStrength: 1
+    - _GreenParallaxX: 0.12
+    - _GreenSmoothX: 0
+    - _GreenSmoothness: 0
+    - _GreenSurfaceBrightness: 0
+    - _GreenSurfaceOpacity: 0
+    - _GreenSurfaceSmoothNatural: 1
+    - _GreenSurfaceTiling: 1
+    - _GreenUseSatelliteforBase: 0
+    - _Metallic: 0
+    - _Mode: 0
+    - _OcclusionStrength: 1
+    - _OverallDesaturate: 0.18
+    - _Parallax: 0.02
+    - _RedAOBrightness: 1.5
+    - _RedBaseBlend: 1
+    - _RedBaseIndex: 5
+    - _RedBaseSatelliteSwitch: 0
+    - _RedBaseTiling: 100
+    - _RedBlendDistance: 0
+    - _RedBlendStrength: 2
+    - _RedChannelBlend: 8.180277
+    - _RedChannelOpacity: 0
+    - _RedDetailDesaturate: 0
+    - _RedDetailDistance: 15
+    - _RedDetailFalloff: 3
+    - _RedDetailIndex: 14
+    - _RedDetailOpacity: 0.5
+    - _RedDetailTiling: 2.5
+    - _RedDistanceBlend: 1
+    - _RedDistanceFalloff: 0
+    - _RedFalloff: 0.1
+    - _RedFarNRMStrength: 2.5
+    - _RedFarNRMTiling: 8
+    - _RedMowlineAge: 0
+    - _RedMowlineOffset: 0
+    - _RedMowlineOpacity: 0.2
+    - _RedMowlineRotation: 0
+    - _RedMowlineTiling: 0
+    - _RedMowlineVertCross: 0
+    - _RedNRMBlendDistance: 12
+    - _RedNRMFalloff: 2
+    - _RedNearNRMStrength: 1.5
+    - _RedNormalStrength: 0
+    - _RedOverallColorStrength: 1
+    - _RedParallaxX: 0
+    - _RedSmoothX: 0
+    - _RedSmoothness: 0
+    - _RedSurfaceBrightness: 1
+    - _RedSurfaceOpacity: 0.6
+    - _RedSurfaceSmoothNatural: 1
+    - _RedSurfaceTiling: 45
+    - _RedUseSatelliteforBase: 0
+    - _SatelliteOffsetX: 0
+    - _SatelliteOffsetY: 0
+    - _SlopePower: 0.2
+    - _SlopePower1: 0.25
+    - _SlopeShading: 1
+    - _SlopeShading1: 1
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _TerrainSize: 0
+    - _UVSec: 0
+    - _ZWrite: 1
+    - __dirty: 1
+    m_Colors:
+    - _BlackBaseColorTint: {r: 0.5466803, g: 0.5660378, b: 0.48860806, a: 0}
+    - _BlackDetailColorTint: {r: 0.5367887, g: 0.6415094, b: 0.46902794, a: 0}
+    - _BlackOverallColor: {r: 0.8301887, g: 0.8301887, b: 0.8301887, a: 1}
+    - _BlueBaseColorTint: {r: 1, g: 1, b: 1, a: 0}
+    - _BlueDetailColorTint: {r: 0, g: 0, b: 0, a: 0}
+    - _BlueOverallColor: {r: 1, g: 1, b: 1, a: 0}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _GreenBaseColorTint: {r: 1, g: 1, b: 1, a: 0}
+    - _GreenDetailColorTint: {r: 0, g: 0, b: 0, a: 0}
+    - _GreenOverallColor: {r: 1, g: 1, b: 1, a: 0}
+    - _RedBaseColorTint: {r: 0.7735849, g: 0.76531386, b: 0.71155214, a: 0}
+    - _RedDetailColorTint: {r: 0.8490566, g: 0.84505165, b: 0.84505165, a: 0}
+    - _RedOverallColor: {r: 0.9056604, g: 0.8995814, b: 0.86721253, a: 0}
+    - _SlopeShadeTint: {r: 0, g: 0, b: 0, a: 0}

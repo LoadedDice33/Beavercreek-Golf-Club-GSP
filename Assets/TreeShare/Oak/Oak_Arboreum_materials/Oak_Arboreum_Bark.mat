@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Oak_Arboreum_Bark
+  m_Shader: {fileID: 4800000, guid: d659a3d72f1e99545a92cd692d9e2994, type: 3}
+  m_ShaderKeywords: _NORMALMAP _SPECGLOSSMAP
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AOMap:
+        m_Texture: {fileID: 2800000, guid: aacbd067ce43e9548bf8a71b892ed777, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: c1ef90eed6460fc438d856eecd1072b6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 5d948c22b75210d4da836d298c7ac3e7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 2800000, guid: 3e8b6bbf25e43f14c833a6417b27d941, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 2800000, guid: b51f4238c1414604da9b5d7af5cd638e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord4:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _ActivateWind: 0
+    - _BaseDetail: 1
+    - _BumpScale: 1
+    - _ColorShifting: 1
+    - _ColorVariation: 0.15
+    - _CullMode: 2
+    - _Cutoff: 0
+    - _DetailNormalMapScale: 1
+    - _DoubleSidedNormalMode: 0
+    - _DstBlend: 0
+    - _GlobalTurbulenceInfluence: 1
+    - _GlobalWindInfluence: 1
+    - _GlossMapScale: 1
+    - _Glossiness: 0
+    - _GlossyReflections: 1
+    - _Height: 0
+    - _Hue: 0
+    - _Mainlocal: 0
+    - _Metallic: 0
+    - _Mode: 0
+    - _NormStrength: 1
+    - _OcclusionStrength: 1
+    - _Parallax: 0.02
+    - _Positioned: 0
+    - _Pulse_Frequencylocal: 0
+    - _Pulse_Magnitudelocal: 0
+    - _Saturation: 1
+    - _Smooth: 0.02
+    - _Smoothness: 1
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _TextureInfluence: 0.5
+    - _TransAmbient: 0.2
+    - _TransDirect: 1
+    - _TransNormalDistortion: 0.1
+    - _TransScattering: 2
+    - _TransShadow: 0.9
+    - _Translucency: 1
+    - _Turbulencelocal: 0
+    - _UVSec: 0
+    - _Value: 1
+    - _WindModeLeaves: 0
+    - _ZWrite: 1
+    - __dirty: 1
+    m_Colors:
+    - _AO_Darkness: {r: 0.9339623, g: 0.9339623, b: 0.9339623, a: 1}
+    - _Color: {r: 0.990566, g: 0.990566, b: 0.990566, a: 0}
+    - _DetailColor: {r: 1, g: 1, b: 1, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _HueVariation: {r: 1, g: 0.24999997, b: 0, a: 0.1}
+    - _TranslucencyTint: {r: 0.2364577, g: 0.3301887, b: 0, a: 1}
+    - _TransmissionTint: {r: 0.2352941, g: 0.3294118, b: 0, a: 1}
+    - _WindFreq: {r: 1, g: 1, b: 1, a: 0}
+    - _WindVector: {r: 1, g: 1, b: 1, a: 0}

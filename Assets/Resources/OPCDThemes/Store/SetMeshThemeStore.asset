@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -225754252, guid: 49db3063d8cb95f47a1b4973afae3dbf, type: 3}
+  m_Name: SetMeshThemeStore
+  m_EditorClassIdentifier: 
+  theme1slot: {fileID: 11400000, guid: 60a740354e0701048a7a308993f4b088, type: 2}
+  theme2slot: {fileID: 0}
+  theme3slot: {fileID: 0}
+  theme4slot: {fileID: 0}

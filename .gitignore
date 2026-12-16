@@ -1,0 +1,37 @@
+# Unity-generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/MemoryCaptures/
+
+# IDE / generated project files (root only: Assets/ contains OPCD .pdb/.mdb files that must stay)
+/.vs/
+/.vscode/
+/.idea/
+/*.csproj
+/*.sln
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.svd
+sysinfo.txt
+crashlytics-build.properties
+
+# OPCD Build Course logs (written into Assets/)
+/Assets/BuildLogs/
+/Assets/BuildLogs.meta
+
+# GSPro build output and hand-off packages (large; regenerate with GSP > Build Course)
+/*.gspcrse
+/*.unitypackage
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

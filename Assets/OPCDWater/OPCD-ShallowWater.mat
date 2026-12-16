@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: OPCD-ShallowWater
+  m_Shader: {fileID: 4800000, guid: baf4bd78320f5e4479d6cb6c5d4aae83, type: 3}
+  m_ShaderKeywords: _TRANSPARENCY_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CubeMapReflection:
+        m_Texture: {fileID: 8900000, guid: 9e25f96cbb028e94598e0f8a6d9fe808, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Cubemap:
+        m_Texture: {fileID: 8900000, guid: 8e7abca843a1ded4db98597a0ed48945, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: c2bf0bc0e11857945a0ecaa99535fb79, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample1:
+        m_Texture: {fileID: 2800000, guid: a530dd45508bf3d489ba0fe8cff73af8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _BumpScale: 1
+    - _CameraDepthFadeLength: 0
+    - _CameraDepthFadeOffset: 0
+    - _Clarity: 2
+    - _Cutoff: 0.5
+    - _DepthFadeDistance: 0.5
+    - _DetailNormalMapScale: 1
+    - _Distortion: 5
+    - _DstBlend: 0
+    - _FresnelPower: 0
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _LerpStrength: 1
+    - _Metallic: 0
+    - _Mode: 0
+    - _NormalMap1Strength: 1
+    - _NormalMap2Strength: 1
+    - _OcclusionStrength: 1
+    - _Parallax: 0.02
+    - _ShallowWater: 0
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _Transparency: 1
+    - _UVSec: 0
+    - _ZWrite: 1
+    - __dirty: 0
+    m_Colors:
+    - _AnimateUV1XYUV2ZW: {r: -2, g: -2, b: 2, a: 2}
+    - _BaseColor: {r: 0.9528302, g: 0.9528302, b: 0.9528302, a: 0}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _MainColor: {r: 0.6037736, g: 0.5667497, b: 0.5667497, a: 0}
+    - _ReflectionColor: {r: 0, g: 0, b: 0, a: 0}
+    - _RelfectionColor: {r: 0.5566038, g: 0.5566038, b: 0.5566038, a: 0}
+    - _UV1TilingXYScaleZW: {r: 1, g: 1, b: 8, a: 8}
+    - _UV2TilingXYScaleZW: {r: 1, g: 1, b: 8, a: 8}

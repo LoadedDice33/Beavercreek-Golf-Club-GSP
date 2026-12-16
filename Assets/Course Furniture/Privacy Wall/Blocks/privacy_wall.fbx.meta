@@ -1,0 +1,103 @@
+fileFormatVersion: 2
+guid: 7e3d88dd573c6aa47ad1f1291c4e0bf3
+timeCreated: 1526952892
+licenseType: Free
+ModelImporter:
+  serializedVersion: 18
+  fileIDToRecycleName:
+    100000: //RootNode
+    100002: privacy_wall_3mx1.5mH_1post
+    100004: privacy_wall_3mx1.5mH_2posts
+    100006: privacy_wall_3mx3mH_1post
+    100008: privacy_wall_3mx3mH_2posts
+    100010: privacy_wall_post_1.5mH
+    100012: privacy_wall_post_3mH
+    400000: //RootNode
+    400002: privacy_wall_3mx1.5mH_1post
+    400004: privacy_wall_3mx1.5mH_2posts
+    400006: privacy_wall_3mx3mH_1post
+    400008: privacy_wall_3mx3mH_2posts
+    400010: privacy_wall_post_1.5mH
+    400012: privacy_wall_post_3mH
+    2300000: privacy_wall_3mx1.5mH_1post
+    2300002: privacy_wall_3mx1.5mH_2posts
+    2300004: privacy_wall_3mx3mH_1post
+    2300006: privacy_wall_3mx3mH_2posts
+    2300008: privacy_wall_post_1.5mH
+    2300010: privacy_wall_post_3mH
+    3300000: privacy_wall_3mx1.5mH_1post
+    3300002: privacy_wall_3mx1.5mH_2posts
+    3300004: privacy_wall_3mx3mH_1post
+    3300006: privacy_wall_3mx3mH_2posts
+    3300008: privacy_wall_post_1.5mH
+    3300010: privacy_wall_post_3mH
+    4300000: privacy_wall_post_1.5mH
+    4300002: privacy_wall_3mx1.5mH_1post
+    4300004: privacy_wall_3mx1.5mH_2posts
+    4300006: privacy_wall_3mx3mH_1post
+    4300008: privacy_wall_3mx3mH_2posts
+    4300010: privacy_wall_post_3mH
+  materials:
+    importMaterials: 1
+    materialName: 1
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    optimizeGameObjects: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    animationCompression: 1
+    animationRotationError: .5
+    animationPositionError: .5
+    animationScaleError: .5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    splitTangentsAcrossUV: 1
+    normalImportMode: 0
+    tangentImportMode: 1
+  importAnimation: 0
+  copyAvatar: 0
+  humanDescription:
+    human: []
+    skeleton: []
+    armTwist: .5
+    foreArmTwist: .5
+    upperLegTwist: .5
+    legTwist: .5
+    armStretch: .0500000007
+    legStretch: .0500000007
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 690229709, guid: 49db3063d8cb95f47a1b4973afae3dbf, type: 3}
+  m_Name: v4_lush+outer
+  m_EditorClassIdentifier: 
+  SatColorShader: 1
+  HasOuter: 1
+  SatShaderTexture: {fileID: 0}
+  OuterSatShaderTexture: {fileID: 0}
+  TerrainSizeInt: 0
+  OuterSizeInt: 0
+  outermeshMat: {fileID: 2100000, guid: b3ef9960fd69f35468eabaf29f653171, type: 2}
+  outerplotMat: {fileID: 2100000, guid: 37162ed7fa12dd44e926b35407a4efa8, type: 2}
+  courseplaneMat: {fileID: 2100000, guid: d431e6c577b8402469202b722431d9b0, type: 2}
+  bunkerMat: {fileID: 2100000, guid: 24bc2568849b9b24b993392a383b3a55, type: 2}
+  concreteMat: {fileID: 2100000, guid: 666d357c495b4d946831361648856d47, type: 2}
+  deepRoughMat: {fileID: 2100000, guid: a74af6f8a6e64d44abc53f37e10a16d4, type: 2}
+  fairwayMat: {fileID: 2100000, guid: 9a8a16f93132d09469291b873640ff27, type: 2}
+  greenMat: {fileID: 2100000, guid: 0c6dc0b10121ccf4794a745977237bf7, type: 2}
+  pineStrawMat: {fileID: 2100000, guid: ec7cc54d2edf6154c870644f50197fa5, type: 2}
+  roughMat: {fileID: 2100000, guid: 3d0f75b81ccc36b49a68d8f11e85f87a, type: 2}
+  semiRoughMat: {fileID: 2100000, guid: bd1a931cab7558445963671545cfd00f, type: 2}
+  teeMat: {fileID: 2100000, guid: a817f0f81f2b496498ae033ab2335edc, type: 2}
+  waterbaselakeMat: {fileID: 2100000, guid: a885b056c8f14a14dbfeef31d7c629e5, type: 2}
+  waterbasecreekMat: {fileID: 2100000, guid: dd3a88ff38770df44a30fbd7e64ce459, type: 2}
+  waterplaneMat: {fileID: 2100000, guid: 8c2edc42eff17f8448a50b83bb9dd805, type: 2}
+  custom1Mat: {fileID: 2100000, guid: dcc25fa9a6dac764aa474d4cc13db397, type: 2}
+  custom2Mat: {fileID: 2100000, guid: 8135b2742229a6c4ca533f867fd14078, type: 2}
+  custom3Mat: {fileID: 2100000, guid: 8b3e9b492cbc6b444a836cc76c6a4a1d, type: 2}
+  custom4Mat: {fileID: 2100000, guid: d8e6545b0d8b1b74d938d5ba665c7c43, type: 2}
+  curbMat: {fileID: 2100000, guid: e33cc3effe31daf41b99993439bf54b4, type: 2}
+  railtieMat: {fileID: 2100000, guid: 00f58c7ba9022fc4d88c58f87f707af2, type: 2}
+  stonewallMat: {fileID: 2100000, guid: 2e9b062c6632e7f47854621abb53a24a, type: 2}
+  woodwallMat: {fileID: 2100000, guid: 38314aef42607484b9f67740cb6c6c94, type: 2}
+  bridgewoodtype1wallMat: {fileID: 2100000, guid: befec7b6db2ea9b44b6978c0757577e5,
+    type: 2}
+  bridgewoodtype1baseMat: {fileID: 2100000, guid: 883431434c5f4094cac36ae2cc5f3bd5,
+    type: 2}
+  bridgewoodtype2wallMat: {fileID: 2100000, guid: 8c931a7599ec8c94caf3da324a69558b,
+    type: 2}
+  bridgewoodtype2baseMat: {fileID: 2100000, guid: 7669492f30b81a6499d2ac6287d33aef,
+    type: 2}
+  bridgestonetype1wallMat: {fileID: 2100000, guid: b2cda4bd035f16547ada1b50a3587649,
+    type: 2}
+  bridgestonetype1baseMat: {fileID: 2100000, guid: da3b62a4b1dfbae469c427b66960c3b9,
+    type: 2}
+  bridgestonetype2wallMat: {fileID: 2100000, guid: b33b88a2a0c091440ba1a65e061f1578,
+    type: 2}
+  bridgestonetype2baseMat: {fileID: 2100000, guid: fd3c9c13149846d498e1ae4d0618c15b,
+    type: 2}
+  stairsstonetype1Mat: {fileID: 2100000, guid: aa5f6f82229119e4197eb60790695d99, type: 2}
+  stairswoodtype1Mat: {fileID: 2100000, guid: 0caeb673bad54894fa1058fa20dd0668, type: 2}
+  planterwallMat: {fileID: 2100000, guid: 19e41667e7b86064d8c089a3c29e7a88, type: 2}
+  plantermulchMat: {fileID: 2100000, guid: 2cce51214c312354aac5be52a166c597, type: 2}
+  hazardstakeMat: {fileID: 2100000, guid: df6d6f9aefca5a64283ec6c60cc0da31, type: 2}
+  stakesandropesMat: {fileID: 2100000, guid: 795c0bd81dfc04b40815e6d3b1c169ef, type: 2}
+  potwallMat: {fileID: 2100000, guid: 25fdac55173529549a96282110c31575, type: 2}
+  waterbaselakeMatphys: 5
+  waterbasecreekMatphys: 5
+  custom1Matphys: 4
+  custom2Matphys: 4
+  custom3Matphys: 4
+  custom4Matphys: 4
+  teeBlendMat: {fileID: 2100000, guid: 0c771b421b84a4c42aa4fdd3364fde14, type: 2}
+  fairwayBlendMat: {fileID: 2100000, guid: d7b07967fde42364da1af25552bf2fee, type: 2}
+  semiBlendMat: {fileID: 2100000, guid: 1eca3fe21547c1941b7f9570049dd97f, type: 2}
+  pinestrawBlendMat: {fileID: 2100000, guid: cbfd939c1234ece4db5629886e4383d5, type: 2}
+  greenBlendMat: {fileID: 2100000, guid: 63071c37298816246b4608d87db2a75f, type: 2}
+  concreteBlendMat: {fileID: 2100000, guid: 950ec1ef02ad87449b4daa87b13ad90b, type: 2}
+  Custom1BlendMat: {fileID: 2100000, guid: ad3c5b1390c71d444af9f8ec2f1339f1, type: 2}
+  Custom2BlendMat: {fileID: 2100000, guid: b720ec20aa19bad4682c175a9daa6f14, type: 2}
+  Custom3BlendMat: {fileID: 2100000, guid: 21068e6cf008ff64c8639992a08b6d80, type: 2}
+  Custom4BlendMat: {fileID: 2100000, guid: 6fb63941e07a6b94f8bf7740aaeb13f9, type: 2}
+  BunkerBlendMat: {fileID: 2100000, guid: 540a7489c3d33124aa30f9e41c74da60, type: 2}
+  WaterBaseLakeBlendMat: {fileID: 2100000, guid: e1b34d60722dc094191abcac6d48f490,
+    type: 2}
+  WaterBaseCreekBlendMat: {fileID: 2100000, guid: deb61d9677edfaa44b20345a48c2f57d,
+    type: 2}
+  teeBlendToMat: 2
+  fairwayBlendToMat: 2
+  semiBlendToMat: 3
+  pinestrawBlendToMat: 3
+  greenBlendToMat: 1
+  concreteBlendToMat: 9
+  Custom1BlendToMat: 11
+  Custom2BlendToMat: 12
+  Custom3BlendToMat: 13
+  Custom4BlendToMat: 14
+  BunkerBlendToMat: 3
+  WaterBaseLakeBlendToMat: 4
+  WaterBaseCreekBlendToMat: 4

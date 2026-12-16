@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 635063327c5150b4789ed591fb24e800, type: 3}
+  m_Name: IdsTerrainsBackups
+  m_EditorClassIdentifier: 
+  id_terrains: 167b01001a6b0100348c0000
+  terrains:
+  - {fileID: 15600000, guid: a7c90e7925e5d134e9db152566c7123f, type: 2}
+  - {fileID: 15600000, guid: 0327ea2ff1a598041a378c04cffb5262, type: 2}
+  - {fileID: 15600000, guid: 04d49c0b41691d0429b7c64b5ec9d58b, type: 2}
+  id_textures: ec80010086c5000094680000eedd00001fb50000551c01009c600100aed100004edc0000924f0100257101008aa700007a550100e965010055f9000092b00000ea1f010035aa00009e07010079540100
+  textures:
+  - {fileID: 2800000, guid: b33f6005d605f0f4c9da6a3a71aef7b2, type: 3}
+  - {fileID: 2800000, guid: b92c2af0105908b4eb476c5d03781f95, type: 3}
+  - {fileID: 2800000, guid: cff344200e51614498e78e8f88d54273, type: 3}
+  - {fileID: 2800000, guid: 1d1ca9b1ff6a5ce4bbac09d301d51462, type: 3}
+  - {fileID: 2800000, guid: aaf8aa487d001f44f9726eb6ee77d298, type: 3}
+  - {fileID: 2800000, guid: 9015343c9bb2cf74083767e91127c98d, type: 3}
+  - {fileID: 2800000, guid: 2b72cf5dea4955f408e325e1d0470b50, type: 3}
+  - {fileID: 2800000, guid: 91a1945982e98be4d9fe3e3d12fdebd8, type: 3}
+  - {fileID: 2800000, guid: 90ae6bfc405473d42b0dafa5e78d6a5d, type: 3}
+  - {fileID: 2800000, guid: f78d1fe7ea30a8249868e1f136ad07d4, type: 3}
+  - {fileID: 2800000, guid: 0f57937e3dcbc9a4da207262f4665a90, type: 3}
+  - {fileID: 2800000, guid: 682510e7e5a58c848ae4faadfa2ec2d9, type: 3}
+  - {fileID: 2800000, guid: 9ee7b0784a688bf43b76e515a9d9428a, type: 3}
+  - {fileID: 2800000, guid: 9dd6cbfc07e1ea346bc46dcf41ff51e8, type: 3}
+  - {fileID: 2800000, guid: 4f04b4ee8fcaad14b9ff3f07123d9883, type: 3}
+  - {fileID: 0}
+  - {fileID: 2800000, guid: 004299d7135ddce48973658fe551b8cd, type: 3}
+  - {fileID: 2800000, guid: f5c03c3693ea7a14d8a8f8b26e0a4267, type: 3}
+  - {fileID: 2800000, guid: da118a1dc816f8e40a0956a9a691b68d, type: 3}
+  - {fileID: 2800000, guid: 012590af7eb3e614ea38755731675c1d, type: 3}
+  id_treesAndDetailMeshes: 22f600000e750100c93401002897000054d70000f27c01007ac5000037610000a4a80000
+  treesAndDetailMeshes:
+  - {fileID: 1082043296857806, guid: 4b1be7029a1269343a330a1e6a7c321c, type: 2}
+  - {fileID: 100000, guid: c91c1eb85782d5748ace27eb4d7415bb, type: 3}
+  - {fileID: 100016, guid: 469edab27ab6d004d84af2c4a851bd7f, type: 3}
+  - {fileID: 1763307064351256, guid: 187c7ddd678029d44a0d1b00e0b9da89, type: 2}
+  - {fileID: 100004, guid: d027af1092f6b434090f040565e7e656, type: 3}
+  - {fileID: 1804681619620488, guid: add40014f8bd6a64cac74ac7089d563a, type: 2}
+  - {fileID: 1301540979337522, guid: 2bbb8b13413a98e4592d7d675a2b66bd, type: 2}
+  - {fileID: 1640679909662026, guid: 57b3d39812164e24d853268a896dbb99, type: 2}
+  - {fileID: 1005737022443872, guid: 13528e19b1eb2c24c9a5a0ed3c743567, type: 2}
