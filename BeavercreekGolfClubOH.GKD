@@ -1718,11 +1718,11 @@
     {
      "TeeType": "Green",
      "Enabled": true,
-     "Distance": 352.7,
+     "Distance": 346.6,
      "Position": {
-      "x": -352.841,
-      "y": 280.437,
-      "z": 94.84
+      "x": -354.14,
+      "y": 279.162,
+      "z": 82.68
      }
     },
     {
@@ -1810,7 +1810,7 @@
     {
      "TeeType": "Black",
      "Enabled": true,
-     "Distance": 537.7,
+     "Distance": 540.5,
      "Position": {
       "x": -696.819,
       "y": 287.979,
@@ -1820,7 +1820,7 @@
     {
      "TeeType": "Green",
      "Enabled": true,
-     "Distance": 527.4,
+     "Distance": 529.9,
      "Position": {
       "x": -693.117,
       "y": 287.539,
@@ -1830,7 +1830,7 @@
     {
      "TeeType": "Blue",
      "Enabled": true,
-     "Distance": 495.3,
+     "Distance": 497.3,
      "Position": {
       "x": -672.603,
       "y": 286.094,
@@ -1840,7 +1840,7 @@
     {
      "TeeType": "Yellow",
      "Enabled": true,
-     "Distance": 402.2,
+     "Distance": 402.1,
      "Position": {
       "x": -609.947,
       "y": 284.23,
@@ -1850,7 +1850,7 @@
     {
      "TeeType": "White",
      "Enabled": true,
-     "Distance": 402.2,
+     "Distance": 402.1,
      "Position": {
       "x": -609.947,
       "y": 284.23,
@@ -1862,9 +1862,9 @@
      "Enabled": true,
      "Distance": 0.0,
      "Position": {
-      "x": -494.911,
-      "y": 282.326,
-      "z": -356.757
+      "x": -507.42,
+      "y": 283.013,
+      "z": -362.97
      }
     },
     {
@@ -1922,7 +1922,7 @@
     {
      "TeeType": "Black",
      "Enabled": true,
-     "Distance": 426.1,
+     "Distance": 426.4,
      "Position": {
       "x": -164.849,
       "y": 278.059,
@@ -1932,7 +1932,7 @@
     {
      "TeeType": "Green",
      "Enabled": true,
-     "Distance": 377.5,
+     "Distance": 377.7,
      "Position": {
       "x": -203.865,
       "y": 278.622,
@@ -1942,7 +1942,7 @@
     {
      "TeeType": "Blue",
      "Enabled": true,
-     "Distance": 377.5,
+     "Distance": 377.7,
      "Position": {
       "x": -203.865,
       "y": 278.622,
@@ -1952,7 +1952,7 @@
     {
      "TeeType": "Yellow",
      "Enabled": true,
-     "Distance": 328.1,
+     "Distance": 328.6,
      "Position": {
       "x": -248.809,
       "y": 278.587,
@@ -1962,7 +1962,7 @@
     {
      "TeeType": "White",
      "Enabled": true,
-     "Distance": 328.1,
+     "Distance": 328.6,
      "Position": {
       "x": -248.809,
       "y": 278.587,
@@ -1974,9 +1974,9 @@
      "Enabled": true,
      "Distance": 0.0,
      "Position": {
-      "x": -353.717,
-      "y": 281.413,
-      "z": -349.398
+      "x": -349.1,
+      "y": 281.664,
+      "z": -348.04
      }
     }
    ],
@@ -2024,7 +2024,7 @@
     {
      "TeeType": "Black",
      "Enabled": true,
-     "Distance": 390.3,
+     "Distance": 389.7,
      "Position": {
       "x": -498.917,
       "y": 289.028,
@@ -2034,7 +2034,7 @@
     {
      "TeeType": "Green",
      "Enabled": true,
-     "Distance": 361.5,
+     "Distance": 361.1,
      "Position": {
       "x": -470.6,
       "y": 289.258,
@@ -2044,7 +2044,7 @@
     {
      "TeeType": "Blue",
      "Enabled": true,
-     "Distance": 328.2,
+     "Distance": 327.9,
      "Position": {
       "x": -441.647,
       "y": 288.526,
@@ -2054,7 +2054,7 @@
     {
      "TeeType": "Yellow",
      "Enabled": true,
-     "Distance": 328.2,
+     "Distance": 327.9,
      "Position": {
       "x": -441.647,
       "y": 288.526,
@@ -2064,7 +2064,7 @@
     {
      "TeeType": "White",
      "Enabled": true,
-     "Distance": 283.8,
+     "Distance": 283.6,
      "Position": {
       "x": -400.807,
       "y": 289.103,
@@ -2076,9 +2076,9 @@
      "Enabled": true,
      "Distance": 0.0,
      "Position": {
-      "x": -290.54,
-      "y": 287.49,
-      "z": -300.984
+      "x": -294.26,
+      "y": 287.386,
+      "z": -302.73
      }
     }
    ],
@@ -2126,7 +2126,7 @@
     {
      "TeeType": "Black",
      "Enabled": true,
-     "Distance": 425.4,
+     "Distance": 439.0,
      "Position": {
       "x": -34.208,
       "y": 286.131,
@@ -2136,7 +2136,7 @@
     {
      "TeeType": "Green",
      "Enabled": true,
-     "Distance": 403.6,
+     "Distance": 416.2,
      "Position": {
       "x": -36.584,
       "y": 284.828,
@@ -2146,7 +2146,7 @@
     {
      "TeeType": "Blue",
      "Enabled": true,
-     "Distance": 357.0,
+     "Distance": 368.0,
      "Position": {
       "x": -33.686,
       "y": 280.433,
@@ -2156,7 +2156,7 @@
     {
      "TeeType": "Yellow",
      "Enabled": true,
-     "Distance": 304.4,
+     "Distance": 314.0,
      "Position": {
       "x": -22.027,
       "y": 275.486,
@@ -2166,7 +2166,7 @@
     {
      "TeeType": "White",
      "Enabled": true,
-     "Distance": 304.4,
+     "Distance": 314.0,
      "Position": {
       "x": -22.027,
       "y": 275.486,
@@ -2178,9 +2178,9 @@
      "Enabled": true,
      "Distance": 0.0,
      "Position": {
-      "x": 39.82,
-      "y": 273.333,
-      "z": -579.96
+      "x": 17.32,
+      "y": 275.035,
+      "z": -582.7
      }
     }
    ],
@@ -2320,7 +2320,7 @@
     {
      "TeeType": "Black",
      "Enabled": true,
-     "Distance": 483.1,
+     "Distance": 498.0,
      "Position": {
       "x": 389.892,
       "y": 274.568,
@@ -2330,7 +2330,7 @@
     {
      "TeeType": "Green",
      "Enabled": true,
-     "Distance": 483.1,
+     "Distance": 498.0,
      "Position": {
       "x": 389.892,
       "y": 274.568,
@@ -2340,7 +2340,7 @@
     {
      "TeeType": "Blue",
      "Enabled": true,
-     "Distance": 483.1,
+     "Distance": 498.0,
      "Position": {
       "x": 389.892,
       "y": 274.568,
@@ -2350,7 +2350,7 @@
     {
      "TeeType": "Yellow",
      "Enabled": true,
-     "Distance": 483.1,
+     "Distance": 498.0,
      "Position": {
       "x": 389.892,
       "y": 274.568,
@@ -2360,7 +2360,7 @@
     {
      "TeeType": "White",
      "Enabled": true,
-     "Distance": 429.1,
+     "Distance": 438.3,
      "Position": {
       "x": 328.128,
       "y": 276.546,
@@ -2372,9 +2372,9 @@
      "Enabled": true,
      "Distance": 0.0,
      "Position": {
-      "x": 227.486,
-      "y": 281.852,
-      "z": -385.037
+      "x": 217.39,
+      "y": 282.061,
+      "z": -409.15
      }
     },
     {
@@ -2382,9 +2382,9 @@
      "Enabled": true,
      "Distance": 0.0,
      "Position": {
-      "x": 134.27,
-      "y": 283.284,
-      "z": -259.381
+      "x": 136.2,
+      "y": 283.063,
+      "z": -254.6
      }
     }
    ],
@@ -2524,7 +2524,7 @@
     {
      "TeeType": "Black",
      "Enabled": true,
-     "Distance": 420.8,
+     "Distance": 425.9,
      "Position": {
       "x": -504.725,
       "y": 279.983,
@@ -2534,7 +2534,7 @@
     {
      "TeeType": "Green",
      "Enabled": true,
-     "Distance": 391.2,
+     "Distance": 396.0,
      "Position": {
       "x": -477.113,
       "y": 279.52,
@@ -2544,7 +2544,7 @@
     {
      "TeeType": "Blue",
      "Enabled": true,
-     "Distance": 340.5,
+     "Distance": 345.4,
      "Position": {
       "x": -432.353,
       "y": 278.335,
@@ -2554,7 +2554,7 @@
     {
      "TeeType": "Yellow",
      "Enabled": true,
-     "Distance": 340.5,
+     "Distance": 345.4,
      "Position": {
       "x": -432.353,
       "y": 278.335,
@@ -2564,7 +2564,7 @@
     {
      "TeeType": "White",
      "Enabled": true,
-     "Distance": 329.0,
+     "Distance": 331.8,
      "Position": {
       "x": -414.456,
       "y": 279.086,
@@ -2576,9 +2576,9 @@
      "Enabled": true,
      "Distance": 0.0,
      "Position": {
-      "x": -305.236,
-      "y": 271.244,
-      "z": 15.273
+      "x": -277.78,
+      "y": 271.377,
+      "z": 11.86
      }
     }
    ],
@@ -2626,7 +2626,7 @@
     {
      "TeeType": "Black",
      "Enabled": true,
-     "Distance": 384.3,
+     "Distance": 388.7,
      "Position": {
       "x": -331.336,
       "y": 283.575,
@@ -2636,17 +2636,17 @@
     {
      "TeeType": "Green",
      "Enabled": true,
-     "Distance": 362.2,
+     "Distance": 365.1,
      "Position": {
-      "x": -352.841,
-      "y": 280.437,
-      "z": 94.84
+      "x": -352.54,
+      "y": 283.678,
+      "z": 132.79
      }
     },
     {
      "TeeType": "Blue",
      "Enabled": true,
-     "Distance": 346.6,
+     "Distance": 351.2,
      "Position": {
       "x": -365.196,
       "y": 283.687,
@@ -2656,7 +2656,7 @@
     {
      "TeeType": "Yellow",
      "Enabled": true,
-     "Distance": 346.6,
+     "Distance": 351.2,
      "Position": {
       "x": -365.196,
       "y": 283.687,
@@ -2666,7 +2666,7 @@
     {
      "TeeType": "White",
      "Enabled": true,
-     "Distance": 346.6,
+     "Distance": 351.2,
      "Position": {
       "x": -365.196,
       "y": 283.687,
@@ -2678,9 +2678,9 @@
      "Enabled": true,
      "Distance": 0.0,
      "Position": {
-      "x": -488.344,
-      "y": 284.867,
-      "z": 120.782
+      "x": -538.39,
+      "y": 285.439,
+      "z": 124.84
      }
     }
    ],
@@ -3034,7 +3034,7 @@
     {
      "TeeType": "Black",
      "Enabled": true,
-     "Distance": 416.2,
+     "Distance": 417.4,
      "Position": {
       "x": -54.525,
       "y": 269.315,
@@ -3044,7 +3044,7 @@
     {
      "TeeType": "Green",
      "Enabled": true,
-     "Distance": 416.2,
+     "Distance": 417.4,
      "Position": {
       "x": -54.525,
       "y": 269.315,
@@ -3054,7 +3054,7 @@
     {
      "TeeType": "Blue",
      "Enabled": true,
-     "Distance": 361.8,
+     "Distance": 363.1,
      "Position": {
       "x": -12.178,
       "y": 268.351,
@@ -3064,7 +3064,7 @@
     {
      "TeeType": "Yellow",
      "Enabled": true,
-     "Distance": 271.3,
+     "Distance": 272.0,
      "Position": {
       "x": 50.211,
       "y": 267.461,
@@ -3074,7 +3074,7 @@
     {
      "TeeType": "White",
      "Enabled": true,
-     "Distance": 271.3,
+     "Distance": 272.0,
      "Position": {
       "x": 50.211,
       "y": 267.461,
@@ -3086,9 +3086,9 @@
      "Enabled": true,
      "Distance": 0.0,
      "Position": {
-      "x": 155.772,
-      "y": 262.931,
-      "z": 370.283
+      "x": 135.3,
+      "y": 264.457,
+      "z": 375.83
      }
     }
    ],
@@ -3248,7 +3248,7 @@
     {
      "TeeType": "Black",
      "Enabled": true,
-     "Distance": 405.1,
+     "Distance": 408.6,
      "Position": {
       "x": 453.575,
       "y": 263.939,
@@ -3258,7 +3258,7 @@
     {
      "TeeType": "Green",
      "Enabled": true,
-     "Distance": 385.1,
+     "Distance": 388.7,
      "Position": {
       "x": 438.237,
       "y": 263.373,
@@ -3268,7 +3268,7 @@
     {
      "TeeType": "Blue",
      "Enabled": true,
-     "Distance": 357.2,
+     "Distance": 360.6,
      "Position": {
       "x": 422.645,
       "y": 262.599,
@@ -3278,7 +3278,7 @@
     {
      "TeeType": "Yellow",
      "Enabled": true,
-     "Distance": 278.0,
+     "Distance": 281.1,
      "Position": {
       "x": 370.249,
       "y": 262.595,
@@ -3288,7 +3288,7 @@
     {
      "TeeType": "White",
      "Enabled": true,
-     "Distance": 278.0,
+     "Distance": 281.1,
      "Position": {
       "x": 370.249,
       "y": 262.595,
@@ -3300,9 +3300,9 @@
      "Enabled": true,
      "Distance": 0.0,
      "Position": {
-      "x": 270.602,
-      "y": 265.532,
-      "z": 124.271
+      "x": 270.5,
+      "y": 265.482,
+      "z": 131.85
      }
     }
    ],
@@ -4653,31 +4653,31 @@
   {
    "TeeType": "Black",
    "Enabled": true,
-   "Distance": 6818.4,
+   "Distance": 6863.6,
    "Position": null
   },
   {
    "TeeType": "Green",
    "Enabled": true,
-   "Distance": 6440.5,
+   "Distance": 6476.8,
    "Position": null
   },
   {
    "TeeType": "Blue",
    "Enabled": true,
-   "Distance": 5934.1,
+   "Distance": 5976.1,
    "Position": null
   },
   {
    "TeeType": "Yellow",
    "Enabled": true,
-   "Distance": 5541.1,
+   "Distance": 5578.9,
    "Position": null
   },
   {
    "TeeType": "White",
    "Enabled": true,
-   "Distance": 5187.3,
+   "Distance": 5217.5,
    "Position": null
   }
  ]

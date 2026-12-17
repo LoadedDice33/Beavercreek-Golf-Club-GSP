@@ -13,7 +13,7 @@ using UnityEngine;
 public static class BeavercreekValidator
 {
     public const string ScenePath = "Assets/Beavercreek/Scenes/Beavercreek Golf Club.unity";
-    const string GkdFile = "BeavercreekGolfClubOH.GKD"; // project root, next to Assets/
+    public const string GkdFile = "BeavercreekGolfClubOH.GKD"; // project root, next to Assets/
     const int ExpectedTees = 90, ExpectedPins = 72;      // 18 holes x 5 tee sets, 18 x 4 pins
 
     static readonly string[] Gsp =
