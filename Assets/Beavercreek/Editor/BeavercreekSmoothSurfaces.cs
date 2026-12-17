@@ -7,7 +7,7 @@ using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 
-// Experiment "Route A": rebuild the playable surface meshes from the surface classification grid
+// Course surface rebuild ("Route A"): rebuilds the playable surface meshes from the surface classification grid
 // (SourceData/Surfaces/classes_0625.u8, 0.625 m cells) with smooth edges, then show them with OPCD materials.
 //
 // Method (2D "surface nets" on the label grid):
@@ -18,13 +18,15 @@ using UnityEngine;
 //  3. Heights: terrain + 1 cm (water: flat at the pond level).
 //  4. Flat uniform areas are merged into blocks up to 20 m, emitted as a fan over all perimeter vertices
 //     (no T-junction cracks). Per-class height tolerance keeps greens/tees at full detail.
-//  5. Isolated copy of the course scene: old surfaces replaced, OPCD theme materials, terrain lowered under.
-// Re-running deletes and rebuilds Assets/Beavercreek/Experiments/Smooth Surfaces/.
+//  5. Rebuilt in place in the course scene: the previous COURSE_SURFACES_SMOOTH and WATER_PLANES are replaced,
+//     and the terrain is a fresh copy of the untouched LiDAR terrain (SourceTerrain), lowered under the surfaces.
+// Re-running deletes and regenerates Assets/Beavercreek/Generated/ (meshes, materials, lowered terrain).
 //   Unity.exe -batchmode -projectPath . -executeMethod BeavercreekSmoothSurfaces.Run -logFile Logs/smooth_unity.log
 public static class BeavercreekSmoothSurfaces
 {
-    const string Root = "Assets/Beavercreek/Experiments/Smooth Surfaces";
-    public const string Scene = Root + "/Beavercreek Golf Club Smooth Test.unity";
+    const string Root = "Assets/Beavercreek/Generated";
+    public const string Scene = BeavercreekValidator.ScenePath;
+    const string SourceTerrain = "Assets/Beavercreek/Terrain/Beavercreek Terrain.asset"; // never modified
     const string Data = "SourceData/Surfaces/";
     static readonly CultureInfo CI = CultureInfo.InvariantCulture;
 
@@ -57,7 +59,7 @@ public static class BeavercreekSmoothSurfaces
         public void Save() { Directory.CreateDirectory("Logs"); File.WriteAllLines("Logs/smooth_surfaces.txt", lines.ToArray()); }
     }
 
-    [MenuItem("Tools/Beavercreek/Experiments/Build Smooth Surfaces Test Scene")]
+    [MenuItem("Tools/Beavercreek/Rebuild Course Surfaces")]
     public static void Run()
     {
         // In the editor: this opens other scenes, so offer to save the user's open scene first.
@@ -79,18 +81,19 @@ public static class BeavercreekSmoothSurfaces
         LoadData();
         CleanLabels();
 
-        SaveWaterPlanes(); // must happen before the old smooth scene is deleted
+        SaveWaterPlanes(); // must happen before the scene's water planes are removed below
         if (AssetDatabase.IsValidFolder(Root)) AssetDatabase.DeleteAsset(Root);
         BeavercreekOpcdSurfaceTest.EnsureFolder(Root + "/CourseMeshes");
         BeavercreekOpcdSurfaceTest.EnsureFolder(Root + "/Terrain");
 
-        // Scene + terrain copy (the main scene and its assets are never modified).
-        var main = EditorSceneManager.OpenScene(BeavercreekValidator.ScenePath, OpenSceneMode.Single);
-        if (!EditorSceneManager.SaveScene(main, Scene, true)) throw new Exception("Could not copy scene");
+        // Rebuild in place: drop the previous generated surfaces and water planes (restored from the prefab below),
+        // and give the terrain a fresh copy of the untouched source terrain to lower.
         var scene = EditorSceneManager.OpenScene(Scene, OpenSceneMode.Single);
+        foreach (var name in new[] { "COURSE_SURFACES_SMOOTH", WaterRoot })
+            for (var old = FindInScene(name); old != null; old = FindInScene(name)) UnityEngine.Object.DestroyImmediate(old);
         var terrain = UnityEngine.Object.FindObjectsOfType<Terrain>().Single();
-        string dstTd = Root + "/Terrain/Beavercreek Terrain Smooth Test.asset";
-        if (!AssetDatabase.CopyAsset(AssetDatabase.GetAssetPath(terrain.terrainData), dstTd)) throw new Exception("Could not copy terrain data");
+        string dstTd = Root + "/Terrain/Beavercreek Terrain Lowered.asset";
+        if (!AssetDatabase.CopyAsset(SourceTerrain, dstTd)) throw new Exception("Could not copy terrain data");
         var td = AssetDatabase.LoadAssetAtPath<TerrainData>(dstTd);
         terrain.terrainData = td;
         var tcol = terrain.GetComponent<TerrainCollider>();
@@ -140,7 +143,7 @@ public static class BeavercreekSmoothSurfaces
     // can be any size and sunk into the ground: wherever it is above the LiDAR ground (by WaterMargin) the grass is
     // cut away and the terrain lowered, so the shoreline follows the real banks. The classification grid's own water
     // and the old WaterSurface planes / invisible water colliders are not used any more.
-    // The smooth scene is regenerated on every rebuild, so WATER_PLANES is saved to WaterPrefab first and restored.
+    // The course surfaces are regenerated on every rebuild, so WATER_PLANES is saved to WaterPrefab first and restored.
     public const string WaterRoot = "WATER_PLANES";
     const string WaterPrefab = "Assets/Beavercreek/Water/Water Planes.prefab";
     const float WaterMargin = 0.05f; // grass continues this far below the water surface, so the edge has no gap
@@ -165,7 +168,7 @@ public static class BeavercreekSmoothSurfaces
         BeavercreekOpcdSurfaceTest.EnsureFolder("Assets/Beavercreek/Water");
         if (go == null)
         {
-            if (File.Exists(WaterPrefab)) { AssetDatabase.DeleteAsset(WaterPrefab); log.Add("water: no " + WaterRoot + " in the smooth scene; saved water planes cleared"); }
+            if (File.Exists(WaterPrefab)) { AssetDatabase.DeleteAsset(WaterPrefab); log.Add("water: no " + WaterRoot + " in the course scene; saved water planes cleared"); }
             return;
         }
         var existing = AssetDatabase.LoadAssetAtPath<GameObject>(WaterPrefab);

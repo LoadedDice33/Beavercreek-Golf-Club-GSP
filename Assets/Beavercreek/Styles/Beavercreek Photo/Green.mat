@@ -410,7 +410,7 @@ Material:
     - _RedIndex: 2
     - _RedMowlineAge: 0
     - _RedMowlineOffset: 0
-    - _RedMowlineOpacity: 0.15
+    - _RedMowlineOpacity: 0.08
     - _RedMowlineRotation: 4.89
     - _RedMowlineTiling: 15
     - _RedMowlineVertCross: 1

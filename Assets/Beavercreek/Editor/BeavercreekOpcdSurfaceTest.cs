@@ -238,7 +238,7 @@ public static class BeavercreekOpcdSurfaceTest
         try
         {
             Directory.CreateDirectory("Logs/shots");
-            foreach (var pair in new[] { new[] { BeavercreekValidator.ScenePath, "main" }, new[] { TestScene, "opcd" }, new[] { BeavercreekSmoothSurfaces.Scene, "smooth" } }.Where(p => File.Exists(p[0])))
+            foreach (var pair in new[] { new[] { BeavercreekValidator.ScenePath, "main" }, new[] { TestScene, "opcd" } }.Where(p => File.Exists(p[0])))
             {
                 EditorSceneManager.OpenScene(pair[0], OpenSceneMode.Single);
                 if (Environment.GetEnvironmentVariable("BCGC_SHOTS_NO_DETAILS") == "1") // diagnostic: hide terrain grass/detail meshes (not saved)

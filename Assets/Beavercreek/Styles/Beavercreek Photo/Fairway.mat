@@ -341,7 +341,7 @@ Material:
     - _GreenDetailDesaturate: 0
     - _GreenDetailDistance: 5000
     - _GreenDetailFalloff: 3
-    - _GreenDetailIndex: 2
+    - _GreenDetailIndex: 0
     - _GreenDetailOpacity: 0.4
     - _GreenDetailTiling: 3
     - _GreenDistanceBlend: 0
@@ -350,7 +350,7 @@ Material:
     - _GreenFarNRMTiling: 9
     - _GreenMowlineAge: 0
     - _GreenMowlineOffset: 0
-    - _GreenMowlineOpacity: 0.28
+    - _GreenMowlineOpacity: 0.14
     - _GreenMowlineRotation: 4.89
     - _GreenMowlineTiling: 35
     - _GreenMowlineVertCross: 0

@@ -8,7 +8,7 @@ using UnityEngine;
 
 // Tools > Beavercreek > Surface Styles: plug-and-play materials for the smooth surfaces.
 // A style (BeavercreekSurfaceStyle asset in Assets/Beavercreek/Styles/<name>/) maps each surface type to a
-// render material and a vertex-paint channel. "Apply" restyles the open smooth scene in seconds (no rebuild):
+// render material and a vertex-paint channel. "Apply" restyles the open course scene in seconds (no rebuild):
 // it swaps the materials on every Spline_ object and repaints the mesh vertex colours. Each style keeps its own
 // material copies, so editing them in the Inspector updates the scene live and never touches the BaseProject.
 // The last applied style is remembered and re-applied by the smooth surfaces rebuild.
@@ -16,6 +16,7 @@ public class BeavercreekSurfaceStylesWindow : EditorWindow
 {
     public const string StylesRoot = "Assets/Beavercreek/Styles";
     const string ActivePref = "BCGC.ActiveSurfaceStyle";
+    public const string DefaultStyle = StylesRoot + "/Beavercreek Photo/Beavercreek Photo.asset";
     public static readonly string[] Surfaces = { "FAIRWAY", "COLLAR", "GREEN", "TEE", "SEMIROUGH", "ROUGH", "DEEPROUGH", "OBGROUND", "BUNKER", "CARTPATH" };
     static readonly Dictionary<string, string> Plain = new Dictionary<string, string>
     {
@@ -37,7 +38,7 @@ public class BeavercreekSurfaceStylesWindow : EditorWindow
 
     void OnGUI()
     {
-        EditorGUILayout.HelpBox("Pick a style, change any surface's material or paint channel, then Apply to restyle the open smooth scene. " +
+        EditorGUILayout.HelpBox("Pick a style, change any surface's material or paint channel, then Apply to restyle the open course scene. " +
             "Use Edit to open a material in the Inspector: changes to it show in the Scene view immediately. " +
             "Physics (how the ball plays) is not affected.", MessageType.Info);
 
@@ -93,10 +94,12 @@ public class BeavercreekSurfaceStylesWindow : EditorWindow
 
     // ------------------------------------------------------------------ apply
 
+    // The last applied style, or DefaultStyle when none was applied on this machine (or it no longer exists).
     public static BeavercreekSurfaceStyle Active()
     {
         var path = EditorPrefs.GetString(ActivePref, "");
         var s = path.Length > 0 ? AssetDatabase.LoadAssetAtPath<BeavercreekSurfaceStyle>(path) : null;
+        if (s == null) s = AssetDatabase.LoadAssetAtPath<BeavercreekSurfaceStyle>(DefaultStyle);
         return s;
     }
 
@@ -372,6 +375,25 @@ public class BeavercreekSurfaceStylesWindow : EditorWindow
     static string Rgb(Color c) { return "(" + (int)(c.r * 255) + "," + (int)(c.g * 255) + "," + (int)(c.b * 255) + ")"; }
 
     // ------------------------------------------------------------------ comparison shots (batch)
+
+    // Batch: opens the course scene, applies the active style (DefaultStyle if none) and saves scene and meshes.
+    public static void ApplyActiveAndSave()
+    {
+        int code = 0;
+        try
+        {
+            var scene = EditorSceneManager.OpenScene(BeavercreekSmoothSurfaces.Scene, OpenSceneMode.Single);
+            var style = Active();
+            string styleName = style.name;
+            int n = Apply(style);
+            if (n == 0) throw new Exception("no objects restyled");
+            EditorSceneManager.SaveScene(scene);
+            AssetDatabase.SaveAssets();
+            Debug.Log("[Styles] saved " + scene.path + " with style " + styleName + " (" + n + " objects)");
+        }
+        catch (Exception e) { Debug.LogException(e); code = 1; }
+        if (Application.isBatchMode) EditorApplication.Exit(code);
+    }
 
     // Renders the same views of holes 1 and 7 for every style: Logs/shots/style_<name>_h<hole>_<view>.png.
     // Restyling here is in memory only; the scene and meshes are not saved.
