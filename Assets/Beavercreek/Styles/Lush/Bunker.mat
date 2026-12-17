@@ -1,0 +1,470 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Bunker
+  m_Shader: {fileID: 4800000, guid: 0082a1fc89f2bf64e9ad7dc16250239a, type: 3}
+  m_ShaderKeywords: _BLACKBASEBLEND_ON _BLACKBASESATELLITESWITCH_ON _BLACKDISTANCEBLEND_ON
+    _BLACKMOWLINEAGE_ON _BLACKSURFACESMOOTHNATURAL_ON _BLUEBASEBLEND_ON _BLUEBASESATELLITESWITCH_ON
+    _BLUEDISTANCEBLEND_ON _BLUEMOWLINEAGE_ON _BLUESURFACESMOOTHNATURAL_ON _GREENBASEBLEND_ON
+    _GREENSURFACESMOOTHNATURAL_ON _REDBASEBLEND_ON _REDCLEANORAGED_ON _REDDETAILTILING_ON
+    _REDSURFACENATURALGRUNGE_ON _REDSURFACESMOOTHNATURAL_ON _SLOPESHADING_ON _TOGGLESWITCH0_ON
+    _TOGGLESWITCH1_ON _TRACKS_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseArray:
+        m_Texture: {fileID: 18700000, guid: 7beef1610adff8c4fb916ca0085cd48c, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseTexture:
+        m_Texture: {fileID: 2800000, guid: dd632f0ba29855c4eacb3b86e7e7ad97, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlackAlbedo:
+        m_Texture: {fileID: 2800000, guid: ff703f7edc6342146bc5dac50f9600f9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlackDetailTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlackHeight:
+        m_Texture: {fileID: 2800000, guid: e8ef27b892d4a3241a663a68cc0562f4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlackHeight1:
+        m_Texture: {fileID: 2800000, guid: 45d90ef92f0375048aade4b683ccbe06, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlackHeight2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlackHeightTexture:
+        m_Texture: {fileID: 2800000, guid: d05ab13478e3ec84c9eccc8cb3ce12e3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlackMASH:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlackNormal:
+        m_Texture: {fileID: 2800000, guid: a3191f46fde9214468b3a962d3a6f10b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlackNormalTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlueDetailTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlueHeightTexture:
+        m_Texture: {fileID: 2800000, guid: 2786a5d4f5ae94747819bc5d1f86859b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlueMASH:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BlueNormalTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailArray:
+        m_Texture: {fileID: 18700000, guid: f5bb3b9afaaf274418ac7a972b4410d1, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GreenDetailTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GreenHeightTexture:
+        m_Texture: {fileID: 2800000, guid: 2786a5d4f5ae94747819bc5d1f86859b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GreenMASH:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GreenNormalTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MowlinesandSurface:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalArray:
+        m_Texture: {fileID: 18700000, guid: 1280b2f7a635077459fb823f3042a551, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OPCDArray:
+        m_Texture: {fileID: 18700000, guid: 15dfe3759844c184e9e863c4cf3c5b65, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OPCDNormalArray:
+        m_Texture: {fileID: 18700000, guid: 264d7ade5f6abb544a0c4b65f728a8f5, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OPCDTextureArray:
+        m_Texture: {fileID: 18700000, guid: 3ad57714c74f0014f9f353803ba94d9d, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RedASH:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RedAlbedo:
+        m_Texture: {fileID: 2800000, guid: 4ad8552cd44f9ab448ffe4ed8ac5d632, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RedHeight:
+        m_Texture: {fileID: 2800000, guid: 77fd5ef19c456f241a39c351122174d6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RedHeightTexture:
+        m_Texture: {fileID: 2800000, guid: 3e889402d76901d40957ce8816890bd9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RedMASH:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RedNormal:
+        m_Texture: {fileID: 2800000, guid: 7b0680c06dc6a53448a4c5586141f1c7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RedNormalTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RedRAM:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RedRoughness:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RedSNA:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Satellite:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture0:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample0:
+        m_Texture: {fileID: 2800000, guid: a8c99e2f8462f3740ba212e6ae967b1f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample1:
+        m_Texture: {fileID: 2800000, guid: fd0d5c3886a82984d815e90eb2e79807, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample4:
+        m_Texture: {fileID: 2800000, guid: 16a6facaf5cf3c6468e95ab9f4c21a76, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TopTexture0:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TopTexture1:
+        m_Texture: {fileID: 2800000, guid: fd0d5c3886a82984d815e90eb2e79807, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TopTexture2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _BaseTextureDesaturate: 0
+    - _BaseTiling: 1728
+    - _BlackAOBrightness: 0.33
+    - _BlackBaseBlend: 1
+    - _BlackBaseIndex: 6
+    - _BlackBaseSatelliteSwitch: 1
+    - _BlackBaseTiling: 50
+    - _BlackBlendDistance: 10
+    - _BlackBlendSharpness: 2.63
+    - _BlackBlendStrength: 2
+    - _BlackChannelOpacity: 0.2
+    - _BlackCurveU: 0
+    - _BlackCurveU1: 0
+    - _BlackCurveV: 0
+    - _BlackCurveV1: 0
+    - _BlackDetailDesaturate: 0
+    - _BlackDetailDistance: 5000
+    - _BlackDetailFalloff: 3
+    - _BlackDetailIndex: 12
+    - _BlackDetailOpacity: 0.9
+    - _BlackDetailTiling: 3.2
+    - _BlackDistanceBlend: 1
+    - _BlackFalloff: 0.5
+    - _BlackFarNRMStrength: 2.5
+    - _BlackFarNRMTiling: 3.2
+    - _BlackMowlineAge: 1
+    - _BlackMowlineOffset: 0
+    - _BlackMowlineOpacity: 0.12
+    - _BlackMowlineRotation: 0
+    - _BlackMowlineTiling: 0
+    - _BlackMowlineVertCross: 0
+    - _BlackNRMBlendDistance: 4.03
+    - _BlackNRMFalloff: 5.64
+    - _BlackNearNRMStrength: 2.5
+    - _BlackNormalStrength: 1
+    - _BlackNormalTiling: 1.25
+    - _BlackOverallColorStrength: 1.4
+    - _BlackParallaxX: 0
+    - _BlackParallaxX1: 0.03
+    - _BlackParallaxX2: 0.12
+    - _BlackSmoothX: 0
+    - _BlackSmoothness: 0
+    - _BlackSurfaceBrightness: 1.08
+    - _BlackSurfaceOpacity: 0.4
+    - _BlackSurfaceSmoothNatural: 1
+    - _BlackSurfaceTiling: 12
+    - _BlackTextureIndex: 14
+    - _BlackTiling: 301.82
+    - _BlackTiling1: 0
+    - _BlackUseSatelliteforBase: 0
+    - _BlendDistance: 15
+    - _BlendFalloff: 1.5
+    - _BlendSharpness: 0.275
+    - _BlueAOBrightness: 0.33
+    - _BlueAOBrightness1: 4.5
+    - _BlueBaseBlend: 1
+    - _BlueBaseIndex: 6
+    - _BlueBaseSatelliteSwitch: 0
+    - _BlueBaseTiling: 50
+    - _BlueBlendDistance: 15
+    - _BlueBlendSharpness: 4.4
+    - _BlueBlendStrength: 2
+    - _BlueChannelBlend: 1
+    - _BlueChannelFade: 0.001
+    - _BlueChannelOpacity: 0.5
+    - _BlueDetailDesaturate: 0
+    - _BlueDetailDistance: 5000
+    - _BlueDetailFalloff: 3
+    - _BlueDetailIndex: 12
+    - _BlueDetailOpacity: 0.9
+    - _BlueDetailTiling: 3
+    - _BlueDistanceBlend: 0
+    - _BlueFalloff: 1.5
+    - _BlueFarNRMStrength: 2.5
+    - _BlueFarNRMTiling: 3.2
+    - _BlueMowlineAge: 1
+    - _BlueMowlineOffset: 0
+    - _BlueMowlineOpacity: 0.12
+    - _BlueMowlineRotation: 0
+    - _BlueMowlineTiling: 0
+    - _BlueMowlineVertCross: 0
+    - _BlueMowlines0vert1cross: 0
+    - _BlueNRMBlendDistance: 4.03
+    - _BlueNRMFalloff: 5.64
+    - _BlueNearNRMStrength: 2.5
+    - _BlueNormalStrength: 1
+    - _BlueNormalTiling: 1
+    - _BlueOverallColorOpacity: 1
+    - _BlueOverallColorStrength: 1.4
+    - _BlueParallaxX: 0
+    - _BlueSmoothX: 0
+    - _BlueSmoothness: 0
+    - _BlueSurfaceBrightness: 1.08
+    - _BlueSurfaceOpacity: 0.4
+    - _BlueSurfaceSmoothNatural: 1
+    - _BlueSurfaceTiling: 12
+    - _BlueTextureIndex: 14
+    - _BlueUseSatelliteforBase: 0
+    - _CleanorAged: 0
+    - _CurvFix: 1
+    - _EdgeLength: 15
+    - _Float0: 0.4
+    - _Float1: 28.26
+    - _Float14: 0
+    - _Float2: 3
+    - _Float3: 0.1
+    - _Float4: 10
+    - _Float5: 0
+    - _Float6: 0
+    - _Float7: 1.5
+    - _Float9: 1
+    - _GlobalBlendSharpness: 0.439
+    - _GreenAOBrightness: 10
+    - _GreenAgeMowline: 0
+    - _GreenBaseBlend: 1
+    - _GreenBaseIndex: 4
+    - _GreenBaseSatelliteSwitch: 0
+    - _GreenBaseTiling: 50
+    - _GreenBlendDistance: 15
+    - _GreenBlendSharpness: 1.54
+    - _GreenBlendStrength: 2
+    - _GreenChannelBlend: 2.2
+    - _GreenChannelOpacity: 0.5
+    - _GreenDesaturateBase: 0
+    - _GreenDetailDesaturate: 0.5
+    - _GreenDetailDistance: 8
+    - _GreenDetailFalloff: 3
+    - _GreenDetailIndex: 20
+    - _GreenDetailOpacity: 0.4
+    - _GreenDetailTiling: 2.37
+    - _GreenDistanceBlend: 0
+    - _GreenFalloff: 1.5
+    - _GreenFarNRMStrength: 1.2
+    - _GreenFarNRMTiling: 10
+    - _GreenMowlineAge: 0
+    - _GreenMowlineOffset: 0
+    - _GreenMowlineOpacity: 0.12
+    - _GreenMowlineRotation: 0
+    - _GreenMowlineTiling: 0
+    - _GreenMowlineVertCross: 0
+    - _GreenMowlines0vert1cross: 0
+    - _GreenNRMBlendDistance: 8
+    - _GreenNRMFalloff: 3
+    - _GreenNearNRMStrength: 1.2
+    - _GreenNormalStrength: 1
+    - _GreenNormalTiling: 1
+    - _GreenOverallColorOpacity: 1
+    - _GreenOverallColorStrength: 0.8
+    - _GreenParallaxX: 0
+    - _GreenSmoothX: 0
+    - _GreenSmoothness: 0
+    - _GreenSurfaceBrightness: 0.4
+    - _GreenSurfaceOpacity: 0.234
+    - _GreenSurfaceSmoothNatural: 1
+    - _GreenSurfaceTiling: 75
+    - _GreenTextureIndex: 12
+    - _GreenUseSatelliteforBase: 0
+    - _HeightScale: 0.2
+    - _Int0: 1
+    - _Int10: 2
+    - _Int2: 0
+    - _Int3: 1.18
+    - _Int4: 1
+    - _M1M2BlendSharpness: 29
+    - _M1M2BlendStrength1: 12
+    - _M2M3BlendSharpness: 42
+    - _M2M3BlendStrength1: 5
+    - _M3M4BlendSharpness: 0.57
+    - _M3M4BlendStrength1: 1
+    - _Mowlines0vert1cross: 0
+    - _Multiply: 1
+    - _OverallDesaturate: 0.1
+    - _RedAOBrightness: 10
+    - _RedAgeMowline: 0
+    - _RedBaseBlend: 1
+    - _RedBaseIndex: 4
+    - _RedBaseSatelliteSwitch: 0
+    - _RedBaseTiling: 50
+    - _RedBlendDistance: 20
+    - _RedBlendSharpness: 1
+    - _RedBlendStrength: 2
+    - _RedChannelBlend: 6.45
+    - _RedChannelBlend1: 8.180277
+    - _RedChannelOpacity: 0.6
+    - _RedCleanorAged: 1
+    - _RedDesatirateBase: 0
+    - _RedDesaturateBase: 0
+    - _RedDetailDesaturate: 0.5
+    - _RedDetailDistance: 8
+    - _RedDetailFalloff: 3
+    - _RedDetailIndex: 20
+    - _RedDetailOpacity: 0.4
+    - _RedDetailTiling: 2
+    - _RedDistanceBlend: 0
+    - _RedFalloff: 5
+    - _RedFarNRMStrength: 1.2
+    - _RedFarNRMTiling: 10
+    - _RedIndex: 2
+    - _RedMowlineAge: 0
+    - _RedMowlineOffset: 0
+    - _RedMowlineOpacity: 0.12
+    - _RedMowlineRotation: 0
+    - _RedMowlineTiling: 0
+    - _RedMowlineVertCross: 0
+    - _RedMowlines0vert1cross: 0
+    - _RedNRMBlendDistance: 8
+    - _RedNRMFalloff: 3
+    - _RedNearNRMStrength: 1.2
+    - _RedNormalStrength: 0.7
+    - _RedNormalTiling: 3
+    - _RedOverallColorOpacity: 1.13
+    - _RedOverallColorStrength: 0.8
+    - _RedParallaxX: 0
+    - _RedSmoothX: 0
+    - _RedSmoothness: 0
+    - _RedSurfaceBrightness: 0.4
+    - _RedSurfaceNaturalGrunge: 1
+    - _RedSurfaceOpacity: 0.234
+    - _RedSurfaceSmoothNatural: 1
+    - _RedSurfaceTiling: 75
+    - _RedTextureIndex: 8
+    - _RedTiling: 300
+    - _RedUseSatelliteforBase: 0
+    - _SatelliteOffsetX: 0
+    - _SatelliteOffsetY: 0
+    - _SlopePower: 0.2
+    - _SlopePower1: 0.25
+    - _SlopeShading: 1
+    - _SlopeShading1: 1
+    - _TerrainSize: 0
+    - _TessMax: 25
+    - _TessMin: 10
+    - _TessPhongStrength: 0
+    - _TessValue: 15
+    - _ToggleSwitch0: 1
+    - _ToggleSwitch1: 1
+    - _Tracks: 1
+    - _VisibleTracks: 0
+    - __dirty: 0
+    m_Colors:
+    - _BlackBaseColorTint: {r: 1, g: 0.9967279, b: 0.9198113, a: 0}
+    - _BlackDetailColor: {r: 0.76293725, g: 0.764151, b: 0.7245016, a: 0}
+    - _BlackDetailColorTint: {r: 1, g: 1, b: 0.9198113, a: 0}
+    - _BlackOverallColor: {r: 0.8867924, g: 0.8823893, b: 0.8658775, a: 0}
+    - _BlueBaseColorTint: {r: 1, g: 0.9967279, b: 0.9198113, a: 0}
+    - _BlueBaseColorTint1: {r: 0, g: 0, b: 0, a: 0}
+    - _BlueDetailColor: {r: 1, g: 1, b: 1, a: 0}
+    - _BlueDetailColorTint: {r: 1, g: 1, b: 0.9198113, a: 0}
+    - _BlueOverallColor: {r: 0.8867924, g: 0.8823893, b: 0.8658775, a: 0}
+    - _Color0: {r: 0.59966797, g: 0.6320754, b: 0.5575382, a: 1}
+    - _Color1: {r: 0.51740986, g: 0.5566037, b: 0.48046446, a: 1}
+    - _Color2: {r: 0, g: 0, b: 0, a: 0}
+    - _Color3: {r: 0, g: 0, b: 0, a: 0}
+    - _GreenBaseColorTint: {r: 0.54148203, g: 0.5490196, b: 0.4346245, a: 0}
+    - _GreenBaseColorTint1: {r: 0, g: 0, b: 0, a: 0}
+    - _GreenDetailColor: {r: 0.3962264, g: 0.34950158, b: 0.34950158, a: 0}
+    - _GreenDetailColorTint: {r: 0.38452226, g: 0.43329263, b: 0.35345998, a: 0}
+    - _GreenOverallColor: {r: 0.745283, g: 0.7153311, b: 0.6925506, a: 1}
+    - _GreenOverallColor1: {r: 1, g: 1, b: 1, a: 0}
+    - _OverallColor: {r: 0.71039516, g: 0.735849, b: 0.6976682, a: 1}
+    - _RedBaseColorTint: {r: 0.54148203, g: 0.5490196, b: 0.43462446, a: 0}
+    - _RedDetailColor: {r: 0.3053604, g: 0.3962264, b: 0.28969383, a: 0}
+    - _RedDetailColorTint: {r: 0.38452223, g: 0.4332926, b: 0.35345992, a: 0}
+    - _RedOverallColor: {r: 0.745283, g: 0.7153311, b: 0.6925506, a: 1}
+    - _RedOverallColor1: {r: 0.8867924, g: 0.8867924, b: 0.8867924, a: 0}
+    - _RedOverallColor2: {r: 0.8396226, g: 0.8396226, b: 0.8396226, a: 0}
+    - _SlopeShadeTint: {r: 0, g: 0, b: 0, a: 0}
+    - _SpecColor: {r: 1, g: 1, b: 1, a: 1}

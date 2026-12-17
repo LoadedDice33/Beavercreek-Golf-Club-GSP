@@ -35,3 +35,8 @@ crashlytics-build.properties
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Not part of the Unity project (kept locally only)
+/Yardage Book/
+/CLAUDE.md
+/.claude/

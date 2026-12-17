@@ -25,7 +25,9 @@ public static class BeavercreekValidator
     [MenuItem("Tools/Beavercreek/Validate Course Scene")]
     public static void Validate()
     {
-        EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
+        string scenePath = Environment.GetEnvironmentVariable("BCGC_SCENE"); // optional: validate another scene
+        if (string.IsNullOrEmpty(scenePath)) scenePath = ScenePath;
+        EditorSceneManager.OpenScene(scenePath, OpenSceneMode.Single);
         var errors = new List<string>();
         var info = new StringBuilder();
 
@@ -118,7 +120,8 @@ public static class BeavercreekValidator
         else errors.Add("GKD file missing: " + gkdPath);
 
         Directory.CreateDirectory("Logs");
-        File.WriteAllText("Logs/validation.txt", info + (errors.Count > 0 ? "ERRORS:\n" + string.Join("\n", errors.ToArray()) : "ALL CHECKS PASSED") + "\n");
+        info.Insert(0, "scene: " + scenePath + "\n");
+        File.WriteAllText("Logs/validation.txt", info +(errors.Count > 0 ? "ERRORS:\n" + string.Join("\n", errors.ToArray()) : "ALL CHECKS PASSED") + "\n");
         if (errors.Count > 0)
         {
             Debug.LogError("Course validation failed:\n" + string.Join("\n", errors.ToArray()));

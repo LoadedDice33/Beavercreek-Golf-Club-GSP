@@ -37,4 +37,7 @@
 Assets/Beavercreek/Terrain/*.asset filter=lfs diff=lfs merge=lfs -text
 Assets/Beavercreek/CourseMeshes/*.asset filter=lfs diff=lfs merge=lfs -text
 Assets/Beavercreek/Models/**/*.asset filter=lfs diff=lfs merge=lfs -text
+Assets/Beavercreek/Experiments/**/CourseMeshes/*.asset filter=lfs diff=lfs merge=lfs -text
+Assets/Beavercreek/Experiments/**/Terrain/*.asset filter=lfs diff=lfs merge=lfs -text
 Assets/Resources/OPCD[[:space:]]MAHS[[:space:]]Resources/Arrays/*.asset filter=lfs diff=lfs merge=lfs -text
+*.u8 filter=lfs diff=lfs merge=lfs -text

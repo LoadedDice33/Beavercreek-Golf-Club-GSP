@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b88f4434b4ba3f4394a5899e4d88afd, type: 3}
+  m_Name: Default
+  m_EditorClassIdentifier: 
+  notes: OPCD v4_default theme.
+  entries:
+  - surface: FAIRWAY
+    material: {fileID: 2100000, guid: 7d9c3ddb463222f4eb0b476bf24fbce7, type: 2}
+    channel: 0
+  - surface: COLLAR
+    material: {fileID: 2100000, guid: a224eece10baa9044997a4ee1fa32f79, type: 2}
+    channel: 0
+  - surface: GREEN
+    material: {fileID: 2100000, guid: 92d8d2699145c3e4281e84928eeb6034, type: 2}
+    channel: 3
+  - surface: TEE
+    material: {fileID: 2100000, guid: a61ea3199f4e4bd479bca29c524d2cba, type: 2}
+    channel: 3
+  - surface: SEMIROUGH
+    material: {fileID: 2100000, guid: 2c4f385e8d7abc14aaacc29daa6785ff, type: 2}
+    channel: 0
+  - surface: ROUGH
+    material: {fileID: 2100000, guid: 73f8455ecef223046a23fcf2d42e597b, type: 2}
+    channel: 3
+  - surface: DEEPROUGH
+    material: {fileID: 2100000, guid: 197da633db82e344a90ac4e24170b101, type: 2}
+    channel: 3
+  - surface: OBGROUND
+    material: {fileID: 2100000, guid: f75d1cdb156fdf34e927905b55cbf672, type: 2}
+    channel: 3
+  - surface: BUNKER
+    material: {fileID: 2100000, guid: ca3cc1bb88e6ba04b831967ed6d46c6b, type: 2}
+    channel: 3
+  - surface: CARTPATH
+    material: {fileID: 2100000, guid: c03bdae711af59a40aa4bbb1fd442a11, type: 2}
+    channel: 0
